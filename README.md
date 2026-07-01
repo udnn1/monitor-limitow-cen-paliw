@@ -15,8 +15,24 @@
 <p align="center">
   <img alt="gov.pl" src="https://img.shields.io/badge/gov.pl-dane-D4213D?style=for-the-badge&logo=gov.uk&logoColor=white&labelColor=8E1428">
   <img alt="Telegram" src="https://img.shields.io/badge/Telegram-bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=1C7CB0">
-  <img alt="Status" src="https://img.shields.io/badge/status-active-2EA043?style=for-the-badge&logo=statuspage&logoColor=white&labelColor=1A6B2C">
+  <img alt="Status" src="https://img.shields.io/badge/status-zako%C5%84czony%2030.06.2026-8B949E?style=for-the-badge&logo=statuspage&logoColor=white&labelColor=5A626B">
 </p>
+
+> ## ⛔ Projekt zakończony — 30 czerwca 2026
+>
+> Aplikacja monitorowała **maksymalne ceny detaliczne paliw** wyznaczane przez
+> ministra energii w ramach rządowego programu **„Ceny Paliw Niżej" (CPN)**.
+> Mechanizm cen maksymalnych obowiązywał wyłącznie tak długo, jak utrzymana była
+> **obniżona stawka VAT na paliwa (8% zamiast 23%)**.
+>
+> **30 czerwca 2026 r.** program CPN wygasł: minister energii po raz ostatni
+> ustalił ceny maksymalne (ostatnie wartości — Pb95 6,00 zł/l, Pb98 6,68 zł/l,
+> ON 6,19 zł/l). Od **1 lipca 2026 r.** VAT na paliwa wrócił do 23%, a wraz z nim
+> zniknął mechanizm cen maksymalnych — resort przestał publikować te dane.
+>
+> Tym samym projekt stracił swoje źródło danych i **nie jest już rozwijany**.
+> Repozytorium pozostaje jako archiwum. Aktywnie rozwijana jest jego następczyni —
+> [monitor promocji paliwowych](https://github.com/udnn1/monitor-promocji-paliwowych).
 
 ## O projekcie
 
