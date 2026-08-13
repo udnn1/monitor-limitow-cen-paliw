@@ -31,8 +31,7 @@
 > zniknął mechanizm cen maksymalnych — resort przestał publikować te dane.
 >
 > Tym samym projekt stracił swoje źródło danych i **nie jest już rozwijany**.
-> Repozytorium pozostaje jako archiwum. Aktywnie rozwijana jest jego następczyni —
-> [monitor promocji paliwowych](https://github.com/udnn1/monitor-promocji-paliwowych).
+> Repozytorium pozostaje jako archiwum. Następczyni - https://paliwo.pomo.st/
 
 ## O projekcie
 
